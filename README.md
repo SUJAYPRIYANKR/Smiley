@@ -1,5 +1,5 @@
 # Ex07 Smiley Drawing using HTML5 Canvas
-## Date:
+## Date:8/12/2026
 ## AIM:
 To design a web application to draw a smiley face using HTML5 Canvas and JavaScript.
 ## DESIGN STEPS:
@@ -22,12 +22,54 @@ Use CSS to create an attractive webpage and properly align the Canvas.
 Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## PROGRAM
+```
+smiely.html
+<html>
+    <head><tittle></tittle>
+    </head>
+    <body>
+        <h1>SUJAY PRIYAN K R (26016948)</h1>
+        <canvas id="myCanvas" width="600" height="300"></canvas>
+            <script src="smile.js"></script>
 
+   
+      </body>
+    </html>
+
+smile.js
+var c = document.getElementById("myCanvas");
+        var ctx = c.getContext("2d");
+
+       
+
+        ctx.beginPath();
+        ctx.arc(300, 150, 120, 0, 2 * Math.PI);
+        ctx.fillStyle = "yellow";
+        ctx.fill();
+        ctx.stroke();
+       
+        
+        ctx.beginPath();
+        ctx.arc(255, 115, 15, 0, 2 * Math.PI);
+        ctx.fillStyle = "black";
+        ctx.fill();
+
+        ctx.beginPath();
+        ctx.arc(345, 115, 15, 0, 2 * Math.PI);
+        ctx.fillStyle = "black";
+        ctx.fill();
+
+        ctx.beginPath();
+        ctx.arc(300, 160, 70, 0.15 * Math.PI, 0.85 * Math.PI);
+        ctx.lineWidth = 10;
+        ctx.stroke();
+
+```
 
 
 ## OUTPUT
-
-
+![alt text](image.png)
+![alt text](image-1.png)
 
 ## RESULT
 Thus the program for creating Smiley using HTML5 Canvas graphics is successfully executed.
